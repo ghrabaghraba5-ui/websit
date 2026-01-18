@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma;
+    background: #eef3f8;
+}
+
+/* الهيدر */
+.header {
+    
+    background: linear-gradient(to left, #083b6f, #0b5fa5);
+    padding: 20px 50px;
+    margin:20px 30px ;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    float: right;
+    height: 600px;
+}
+.log{
+    width: 100px;
+}
+
+.header img {
+    height: 60px;
+    nav-up: auto;
+}
+.main-heading{
+    text-align: center;
+}
+.header ul li a {
+    display: flex;
+    list-style: none;
+    flex: 1;
+    padding: 20px 0 10px 0;
+    color: #fff;
+    float: right;
+    text-decoration: none;
+    margin-right: 40px;
+    font-size: 24px;
+}
+
+/* الحاوية */
+.container {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+/* البطاقة */
+.card {
+    background: #fff;
+    width: 850px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.card .main-heading{
+    background-color: var(--color-section);
+    position: relative;
+    padding: 10px;
+
+}
+
+/* الصفوف */
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.field {
+    flex: 1;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #083b6f;
+    font-weight: bold;
+    color: var(--color-section);
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* الأزرار */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    background: linear-gradient(to left, #083b6f, #0b5fa5);
+    color: #fff;
+}
+
+button.secondary {
+    background: linear-gradient(to left, #0b5fa5, #083b6f);
+}
+
+/* الفوتر */
+footer {
+    background: #083b6f;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
